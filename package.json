@@ -1,0 +1,13 @@
+{
+  "name": "accesscheck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Accesscheck — 공공 웹 화면의 HTML에서 문서 기반·제목 구조·대체 텍스트·표·레이블·링크 이름·키보드·변화 알림을 여덟 신호로 판정하는 정적 도구 (KO/EN, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/accesscheck.test.js",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  }
+}
