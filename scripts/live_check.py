@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""라이브 실조작 검증 — https://changgi.github.io/revline/ 에서 직접 눌러 확인한다.
+"""라이브 실조작 검증 — https://changgi.github.io/accesscheck/ 에서 직접 눌러 확인한다.
 
 사용법: python3 scripts/live_check.py [URL]
 """
@@ -23,7 +23,7 @@ HANGUL = re.compile(r"[\uac00-\ud7af]")
 
 
 def main() -> int:
-    url = (sys.argv[1] if len(sys.argv) > 1 else "https://changgi.github.io/revline/").rstrip("/") + "/"
+    url = (sys.argv[1] if len(sys.argv) > 1 else "https://changgi.github.io/accesscheck/").rstrip("/") + "/"
     results: list[tuple[str, bool, str]] = []
     errors: list[str] = []
     err2: list[str] = []
